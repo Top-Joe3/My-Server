@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+}
+header {
+  padding: 2vw;
+  display: flex;
+  justify-content: space-between;
+}
+header p {
+  font-weight: 900;
+  font-size: xx-large;
+}
+.headerRight {
+  display: flex;
+  gap: 1.5vw;
+}
+a {
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+a:hover {
+  background-color: white;
+  color: black;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+main h1 {
+  font-style: oblique;
+}
+main p {
+  font-family: "Courier New", Courier, monospace;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 2vw;
+  font-weight: 900;
+}
+.redHeading {
+  color: red;
+}
